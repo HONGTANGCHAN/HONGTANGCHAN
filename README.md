@@ -55,5 +55,5 @@ I am a student who enjoys building practical web applications, learning how syst
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by. Feel free to connect.</sub>
+  <sub>Thanks for stopping by.</sub>
 </div>
