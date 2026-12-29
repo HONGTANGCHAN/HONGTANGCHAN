@@ -4,7 +4,7 @@
 
 <div align="center">
 
-### Student / Developer
+### Student
 
 I am a student who enjoys building practical web applications, learning how systems work, and turning ideas into clean, secure products.
 
