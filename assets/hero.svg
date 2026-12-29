@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070D"/>
+      <stop offset="0.55" stop-color="#0A1020"/>
+      <stop offset="1" stop-color="#0D1528"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(985 120) rotate(90) scale(190 270)">
+      <stop stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 300) rotate(-90) scale(240 300)">
+      <stop stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="760" y1="54" x2="1140" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="56" y1="48" x2="240" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#1E293B" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <filter id="softShadow" x="700" y="10" width="520" height="300" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glowCyan)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#glowBlue)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+
+  <rect x="56" y="48" width="184" height="4" rx="2" fill="url(#accent)"/>
+  <text x="56" y="96" fill="#38BDF8" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="3.2">STUDENT / DEVELOPER</text>
+  <text x="54" y="172" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="1.2">CHANHT</text>
+  <text x="58" y="209" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="17">Building practical web experiences with clean code and secure systems.</text>
+  <text x="58" y="250" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="13" letter-spacing="2">JAVASCRIPT / HTML / PYTHON / C++</text>
+  <text x="58" y="277" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="12" letter-spacing="1.4">@HONGTANGCHAN</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="760" y="54" width="380" height="192" rx="20" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+  <path d="M780 54H1120" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+  <rect x="760" y="54" width="380" height="40" rx="20" fill="#0E172A" fill-opacity="0.75"/>
+  <rect x="760" y="74" width="380" height="20" fill="#0E172A" fill-opacity="0.75"/>
+  <path d="M760 94H1140" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="786" cy="74" r="4" fill="#F97316"/>
+  <circle cx="802" cy="74" r="4" fill="#FBBF24"/>
+  <circle cx="818" cy="74" r="4" fill="#34D399"/>
+  <text x="842" y="78" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11">chanht.profile.js</text>
+
+  <rect x="786" y="112" width="44" height="8" rx="4" fill="#F97316"/>
+  <rect x="838" y="112" width="112" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="958" y="112" width="66" height="8" rx="4" fill="#8B5CF6"/>
+  <rect x="786" y="134" width="66" height="8" rx="4" fill="#22D3EE"/>
+  <rect x="860" y="134" width="144" height="8" rx="4" fill="#334155"/>
+  <rect x="1012" y="134" width="86" height="8" rx="4" fill="#F59E0B"/>
+  <rect x="786" y="156" width="28" height="8" rx="4" fill="#64748B"/>
+  <rect x="822" y="156" width="178" height="8" rx="4" fill="#1D4ED8"/>
+  <rect x="786" y="178" width="48" height="8" rx="4" fill="#A78BFA"/>
+  <rect x="842" y="178" width="116" height="8" rx="4" fill="#334155"/>
+  <rect x="966" y="178" width="106" height="8" rx="4" fill="#0EA5E9"/>
+  <rect x="786" y="200" width="86" height="8" rx="4" fill="#34D399"/>
+  <rect x="880" y="200" width="132" height="8" rx="4" fill="#334155"/>
+  <rect x="786" y="222" width="38" height="8" rx="4" fill="#F97316"/>
+  <rect x="832" y="222" width="194" height="8" rx="4" fill="#1E293B"/>
+  <rect x="1034" y="222" width="62" height="8" rx="4" fill="#38BDF8" fill-opacity="0.6"/>
+
+  <g>
+    <rect x="700" y="36" width="106" height="30" rx="15" fill="#07101F" stroke="#22D3EE" stroke-opacity="0.5"/>
+    <circle cx="718" cy="51" r="3" fill="#22D3EE"/>
+    <text x="728" y="55" fill="#BAE6FD" font-family="Consolas, Monaco, monospace" font-size="10" letter-spacing="1.2">SECURE API</text>
+  </g>
+  <g>
+    <rect x="1018" y="252" width="132" height="30" rx="15" fill="#07101F" stroke="#F97316" stroke-opacity="0.45"/>
+    <text x="1038" y="271" fill="#FDBA74" font-family="Consolas, Monaco, monospace" font-size="10" letter-spacing="1.2">D1 / KV / PWA</text>
+  </g>
+
+  <text x="1158" y="118" fill="#475569" font-family="Consolas, Monaco, monospace" font-size="9" text-anchor="end" letter-spacing="1.5">BUILD</text>
+  <text x="1158" y="142" fill="#475569" font-family="Consolas, Monaco, monospace" font-size="9" text-anchor="end" letter-spacing="1.5">SECURE</text>
+  <text x="1158" y="166" fill="#475569" font-family="Consolas, Monaco, monospace" font-size="9" text-anchor="end" letter-spacing="1.5">SHIP</text>
+</svg>
