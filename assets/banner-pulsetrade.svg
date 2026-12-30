@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070D"/>
+      <stop offset="0.58" stop-color="#081221"/>
+      <stop offset="1" stop-color="#0B1B2C"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(565 45) rotate(90) scale(220 245)">
+      <stop stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 410) rotate(-90) scale(250 285)">
+      <stop stop-color="#14B8A6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="previewBg" x1="350" y1="75" x2="610" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07121F"/>
+      <stop offset="1" stop-color="#0D2234"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="30" y1="28" x2="180" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0L0 0 0 32" stroke="#1E293B" stroke-opacity="0.23" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="320" y="44" width="320" height="330" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="640" height="420" rx="24" fill="url(#glowCyan)"/>
+  <rect width="640" height="420" rx="24" fill="url(#glowTeal)"/>
+  <rect width="640" height="420" rx="24" fill="url(#grid)"/>
+
+  <rect x="30" y="27" width="150" height="4" rx="2" fill="url(#accent)"/>
+  <text x="30" y="54" fill="#2DD4BF" font-family="Consolas, Monaco, monospace" font-size="11" font-weight="700" letter-spacing="2.5">FEATURED PROJECT</text>
+
+  <text x="30" y="101" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="800" letter-spacing="-1.5">PulseTrade</text>
+  <text x="31" y="132" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="14">A real-time US stock simulator with live charts,</text>
+  <text x="31" y="153" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="14">fractional shares, and portfolio analytics.</text>
+
+  <g>
+    <rect x="30" y="178" width="72" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="44" cy="192" r="3" fill="#61DAFB"/>
+    <text x="53" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">React</text>
+  </g>
+  <g>
+    <rect x="110" y="178" width="132" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="124" cy="192" r="3" fill="#F38020"/>
+    <text x="133" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">Cloudflare APIs</text>
+  </g>
+  <g>
+    <rect x="250" y="178" width="92" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="264" cy="192" r="3" fill="#A855F7"/>
+    <text x="273" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">Yahoo data</text>
+  </g>
+
+  <text x="30" y="239" fill="#38BDF8" font-family="Consolas, Monaco, monospace" font-size="12">pulsetrade-us.chanht.workers.dev</text>
+  <text x="30" y="259" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="10">OPEN SOURCE / RELEASE v1.0.0</text>
+
+  <g filter="url(#shadow)">
+    <rect x="350" y="75" width="260" height="262" rx="18" fill="url(#previewBg)" stroke="#254057" stroke-width="1.2"/>
+  </g>
+  <path d="M368 75H592" stroke="#22D3EE" stroke-opacity="0.62"/>
+  <rect x="350" y="75" width="260" height="36" rx="18" fill="#0A1825" fill-opacity="0.88"/>
+  <rect x="350" y="93" width="260" height="18" fill="#0A1825" fill-opacity="0.88"/>
+  <path d="M350 111H610" stroke="#1E3447"/>
+  <path d="M372 91L375 86L378 91L383 94L378 97L375 102L372 97L367 94Z" fill="#2DD4BF"/>
+  <text x="392" y="97" fill="#DDF8FF" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">PulseTrade</text>
+  <rect x="542" y="83" width="48" height="20" rx="10" fill="#08201C" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <circle cx="552" cy="93" r="2.5" fill="#34D399"/>
+  <text x="559" y="96.5" fill="#86EFAC" font-family="Consolas, Monaco, monospace" font-size="8">LIVE</text>
+
+  <text x="370" y="134" fill="#647E93" font-family="Consolas, Monaco, monospace" font-size="7" letter-spacing="1">TOTAL ASSETS</text>
+  <text x="370" y="157" fill="#F1F8FC" font-family="Consolas, Monaco, monospace" font-size="21" font-weight="700">$100,000.00</text>
+  <rect x="500" y="130" width="70" height="34" rx="8" fill="#0C2532" stroke="#1D3C4D"/>
+  <text x="510" y="144" fill="#647E93" font-family="Consolas, Monaco, monospace" font-size="6">MARKET</text>
+  <text x="510" y="157" fill="#34D399" font-family="Consolas, Monaco, monospace" font-size="8">22 / 22 LIVE</text>
+
+  <rect x="370" y="174" width="220" height="102" rx="11" fill="#06111D" stroke="#183043"/>
+  <text x="382" y="191" fill="#93AABD" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700">AAPL</text>
+  <text x="578" y="191" fill="#E8F5FB" font-family="Consolas, Monaco, monospace" font-size="9" text-anchor="end">$343.40</text>
+  <path d="M382 256L398 244L414 251L430 234L446 242L462 226L478 235L494 218L510 229L526 211L542 222L578 204V264H382Z" fill="url(#chartArea)"/>
+  <path d="M382 256L398 244L414 251L430 234L446 242L462 226L478 235L494 218L510 229L526 211L542 222L578 204" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="578" cy="204" r="3.5" fill="#2DD4BF" stroke="#06111D" stroke-width="1.5"/>
+
+  <rect x="370" y="286" width="102" height="27" rx="8" fill="#0A2A25" stroke="#1B5A4D"/>
+  <text x="421" y="303.5" fill="#5EEAD4" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" text-anchor="middle">BUY</text>
+  <rect x="482" y="286" width="108" height="27" rx="8" fill="#2A1420" stroke="#5A2735"/>
+  <text x="536" y="303.5" fill="#FDA4AF" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" text-anchor="middle">SELL</text>
+
+  <circle cx="374" cy="323.5" r="3.5" fill="#34D399"/>
+  <text x="384" y="327" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="8">LIVE / v1.0.0</text>
+  <text x="596" y="327" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="7" text-anchor="end">workers.dev</text>
+</svg>

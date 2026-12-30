@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070D"/>
+      <stop offset="0.58" stop-color="#0A1020"/>
+      <stop offset="1" stop-color="#0D1528"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(565 45) rotate(90) scale(220 245)">
+      <stop stop-color="#F97316" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 410) rotate(-90) scale(250 285)">
+      <stop stop-color="#3B82F6" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="previewBg" x1="350" y1="75" x2="610" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="30" y1="28" x2="180" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0L0 0 0 32" stroke="#1E293B" stroke-opacity="0.23" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="320" y="44" width="320" height="330" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="640" height="420" rx="24" fill="url(#glowOrange)"/>
+  <rect width="640" height="420" rx="24" fill="url(#glowBlue)"/>
+  <rect width="640" height="420" rx="24" fill="url(#grid)"/>
+
+  <rect x="30" y="27" width="150" height="4" rx="2" fill="url(#accent)"/>
+  <text x="30" y="54" fill="#F97316" font-family="Consolas, Monaco, monospace" font-size="11" font-weight="700" letter-spacing="2.5">FEATURED PROJECT</text>
+
+  <text x="30" y="101" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="800" letter-spacing="-1.1">PCMSTimetable</text>
+  <text x="31" y="132" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="14">A modern timetable platform for students,</text>
+  <text x="31" y="153" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="14">with schedules, calendars, and admin tools.</text>
+
+  <g>
+    <rect x="30" y="178" width="94" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="44" cy="192" r="3" fill="#F7DF1E"/>
+    <text x="53" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">JavaScript</text>
+  </g>
+  <g>
+    <rect x="132" y="178" width="130" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="146" cy="192" r="3" fill="#F38020"/>
+    <text x="155" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">Workers + D1</text>
+  </g>
+  <g>
+    <rect x="270" y="178" width="54" height="28" rx="14" fill="#0B1426" stroke="#25324A"/>
+    <circle cx="284" cy="192" r="3" fill="#34D399"/>
+    <text x="293" y="196" fill="#CBD5E1" font-family="Consolas, Monaco, monospace" font-size="10">PWA</text>
+  </g>
+
+  <text x="30" y="239" fill="#38BDF8" font-family="Consolas, Monaco, monospace" font-size="12">pcmstimetable.com</text>
+  <text x="30" y="259" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="10">OPEN SOURCE / RELEASE v1.0.0</text>
+
+  <g filter="url(#shadow)">
+    <rect x="350" y="75" width="260" height="262" rx="18" fill="url(#previewBg)" stroke="#26334A" stroke-width="1.2"/>
+  </g>
+  <path d="M368 75H592" stroke="#F97316" stroke-opacity="0.55"/>
+  <rect x="350" y="75" width="260" height="36" rx="18" fill="#0E172A" fill-opacity="0.82"/>
+  <rect x="350" y="93" width="260" height="18" fill="#0E172A" fill-opacity="0.82"/>
+  <path d="M350 111H610" stroke="#1E293B"/>
+  <circle cx="370" cy="93" r="3.5" fill="#F97316"/>
+  <circle cx="383" cy="93" r="3.5" fill="#FBBF24"/>
+  <circle cx="396" cy="93" r="3.5" fill="#34D399"/>
+  <text x="414" y="97" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="9">timetable.app</text>
+  <rect x="542" y="83" width="48" height="20" rx="10" fill="#1A1208" stroke="#F97316" stroke-opacity="0.55"/>
+  <circle cx="552" cy="93" r="2.5" fill="#34D399"/>
+  <text x="559" y="96.5" fill="#FDBA74" font-family="Consolas, Monaco, monospace" font-size="8">LIVE</text>
+
+  <rect x="370" y="128" width="220" height="166" rx="12" fill="#060C18" stroke="#1E293B"/>
+  <text x="396" y="148" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="middle">M</text>
+  <text x="438" y="148" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="middle">T</text>
+  <text x="480" y="148" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="middle">W</text>
+  <text x="522" y="148" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="middle">T</text>
+  <text x="564" y="148" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="middle">F</text>
+  <path d="M380 158V278M422 158V278M464 158V278M506 158V278M548 158V278M580 158V278" stroke="#1E293B" stroke-opacity="0.7"/>
+  <path d="M380 158H580M380 182H580M380 206H580M380 230H580M380 254H580" stroke="#1E293B" stroke-opacity="0.7"/>
+  <rect x="384" y="164" width="34" height="14" rx="4" fill="#3B82F6"/>
+  <rect x="468" y="164" width="34" height="14" rx="4" fill="#8B5CF6"/>
+  <rect x="552" y="164" width="20" height="14" rx="4" fill="#F97316"/>
+  <rect x="426" y="188" width="34" height="14" rx="4" fill="#22D3EE"/>
+  <rect x="510" y="188" width="34" height="14" rx="4" fill="#10B981"/>
+  <rect x="384" y="212" width="34" height="14" rx="4" fill="#F59E0B"/>
+  <rect x="426" y="212" width="34" height="14" rx="4" fill="#6366F1"/>
+  <rect x="510" y="236" width="34" height="14" rx="4" fill="#14B8A6"/>
+  <rect x="552" y="212" width="20" height="14" rx="4" fill="#EF4444"/>
+  <circle cx="374" cy="315" r="3.5" fill="#34D399"/>
+  <text x="384" y="318.5" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="9">LIVE / v1.0.0</text>
+  <text x="596" y="318.5" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="8" text-anchor="end">pcmstimetable.com</text>
+</svg>
